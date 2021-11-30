@@ -19,7 +19,3 @@
 [Dag 8](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-8-(17-11-2021))<br />
 [Dag 9](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-9-(18-11-2021))<br />
 Dag 10: Eindbeoordeling
-
-## 🎓 Research
-[Color scaling](https://github.com/ROEL2407/frontend-data/wiki/Scale-colors-based-on-type)<br />
-[D3 stacked bar chart](https://github.com/ROEL2407/frontend-data/wiki/Stacked-bar-charts-in-D3)
