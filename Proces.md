@@ -1,0 +1,3 @@
+In mijn proces, die u ook in [mijn logboek](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-1-(22-11-2021)) kan vinden, ben ik bezig geweest met react applicatie die een D3 visualisatie af kan beelden. React is compleet nieuw voor mij maar ik heb wel vaker met frameworks gewerkt. Ik heb een vooropleiding met PHP, C# en frontend javascript gedaan dus enige info hierover zou wel overeen moeten komen met nu.
+
+Naar mijn mening was het data ophalen erg moeilijk te begrijpen zonder enige voorkennis van React. Het is niet veel maar de mindset hiervoor moet er wel even zijn. De packages die je kan installeren maken dit wel iets makkelijker doordat je zelf minder moeite hoeft te doen maar kan wel enige verwarring verzorgen.
