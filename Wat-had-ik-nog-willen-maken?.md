@@ -1,0 +1,1 @@
+Wat ik nog had willen maken was een nieuwe diagram maken, zoals een cirkeldiagram bijvoorbeeld. Wat ik ook nog had willen doen is mijn filter functies refactoren tot 1 functie die kijkt welke radiobutton is ingedrukt, waarna de informatie gefilterd wordt.
