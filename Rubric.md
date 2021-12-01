@@ -1,0 +1,2 @@
+Ik maak deze applicatie voor het vak Front-end Applications van de Tech Track van de opleiding Communication and Multimedia Design van de HvA. Hiervoor moet ik mij aan de volgende punten houden:
+![rubric](https://github.com/ROEL2407/Frontend-Applications/blob/main/wiki%20images/rubric.PNG)
