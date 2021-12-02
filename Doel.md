@@ -1,0 +1,4 @@
+Het doel van dit project is het kennis maken met React en met D3, data uit een API tot een visualisatie maken. Dit doe ik namelijk omdat ik de opleiding Communication en Multimedia Design volg aan de HvA. Hierbij ben ik nu bezig met de tech track. Hiervan is het uiteindelijke doel dat ik binnen 6 weken met javascript in de vorm van Functional Programming, code kan cleanen en vervolgens deze data kan visualiseren in een diagram met D3.
+
+Daarnaast is mijn persoonlijke doel ook om javascript meer te begrijpen zodat ik dit later als front-end Developer kan gebruiken. React is daar een goed deel voor aangezien ik dan kennis maak met frameworks voor Javascript.
+
