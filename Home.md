@@ -19,7 +19,7 @@ Ook kunt u de volgende punten in deze wiki vinden:
 [Dag 5](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-5-(26-11-2021))
 ### Week 2
 [Dag 6](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-6-(29-11-2021))<br />
-[Dag 7](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-7-(16-11-2021))<br />
-[Dag 8](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-8-(17-11-2021))<br />
-[Dag 9](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-9-(18-11-2021))<br />
+[Dag 7](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-7-(30-11-2021))<br />
+[Dag 8](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-8-(01-12-2021))<br />
+[Dag 9](https://github.com/ROEL2407/Frontend-Applications/wiki/Dag-9-(02-12-2021))<br />
 Dag 10: Eindbeoordeling
